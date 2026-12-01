@@ -1,0 +1,1390 @@
+{
+  "entries": [
+    {
+      "id": "pjace-x-2127429595117084877",
+      "date": "2026-11-30",
+      "url": "https://x.com/PJaccetturo/status/2127429595117084877",
+      "category": "workflow",
+      "access": "public",
+      "titleEn": "Six lessons from an AI film: rough cut first",
+      "titleZh": "PJ Ace 的六条 AI 电影复盘：先剪故事，再精修",
+      "summaryEn": "The 17-minute breakdown shows why the first cut only needs to communicate the story. Screen it before spending more credits on performances that might be cut. The $35,000 Seedance spend is the creator’s estimate.",
+      "summaryZh": "17 分钟制作复盘。第一版先让团队看懂故事，把成片剪出来再判断哪些表演值得重做。3.5 万美元的 Seedance 开支为作者自述。",
+      "tags": [
+        "Seedance",
+        "Editing",
+        "Budget"
+      ],
+      "resources": [
+        {
+          "labelZh": "作者的 GenCinema 项目站",
+          "labelEn": "Creator’s GenCinema project",
+          "url": "https://gencinema.ai/"
+        }
+      ],
+      "skills": [
+        {
+          "id": "pj-nexus-budget",
+          "label": "Nexus / Claude Skill document",
+          "summaryZh": "团队发布的 Claude 技能文档；入口已核实。这是 Google Docs，不是 ZIP 直链。",
+          "summaryEn": "Verified team Claude Skill in Google Docs, not a direct ZIP download.",
+          "url": "https://docs.google.com/document/d/1VDCVpfQCDHGQNz18qLSdRQ6MSVNw9OeQm9ccgP0lNqM/edit?usp=sharing",
+          "access": "public"
+        }
+      ],
+      "imageUrl": "assets/dec01/pj.webp",
+      "imageAltZh": "PJ Ace 的六条 AI 电影复盘：先剪故事，再精修",
+      "imageAltEn": "Six lessons from an AI film: rough cut first"
+    },
+    {
+      "id": "pjace-x-2126685044114903217",
+      "date": "2026-11-28",
+      "url": "https://x.com/PJaccetturo/status/2126685044114903217",
+      "titleEn": "Nexus finale: Seedance performance cheat sheet",
+      "titleZh": "《Nexus》结局：Seedance 角色表演速查",
+      "summaryEn": "The finale breakdown focuses on performance that feels alive. Review the original post and the linked public excerpt before adapting the method to your cast.",
+      "summaryZh": "这份结局拆解重点不是画质，是怎么让 AI 角色的表演不僵。可对照作者原帖和公开拆解，再决定怎么应用到自己的角色。",
+      "category": "workflow",
+      "access": "public",
+      "tags": [
+        "Nexus",
+        "Seedance",
+        "Performance"
+      ],
+      "imageUrl": "assets/pjace/2121611611286716750.svg",
+      "imageKind": "illustration",
+      "resources": [
+        {
+          "labelZh": "公开拆解与来源",
+          "labelEn": "Public breakdown and sources",
+          "url": "https://opendrama.ai/create/wiki/ai-actor-performance-cheat-sheet-seedance-nexus-episode"
+        }
+      ]
+    },
+    {
+      "id": "pjace-x-2123785938186711183",
+      "titleEn": "Nexus: Prison Break, Part II · Anamorphic cinematography skill",
+      "titleZh": "《Nexus：越狱》第二部｜变形宽银幕镜头技能",
+      "date": "2026-11-20",
+      "summaryEn": "Start with anamorphic environment plates and defined reference roles, then use Claude to build a timed multi-shot Seedance coverage prompt with camera, focus and dialogue cues. The thread shows hangar dialogue and action examples.",
+      "summaryZh": "先制作变形宽银幕场景底图，明确每张参考图的用途，再用 Claude 为 Seedance 写按秒划分的多镜头提示，细化机位、焦点和对白。原帖演示了机库对话和动作两种场景。",
+      "tags": [
+        "X",
+        "Nexus",
+        "Claude",
+        "Seedance",
+        "cinematography"
+      ],
+      "url": "https://x.com/PJaccetturo/status/2123785938186711183",
+      "category": "workflow",
+      "access": "public",
+      "skills": [
+        {
+          "label": "LENS: Anamorphic Blockbuster Skill",
+          "summaryEn": "Author’s public Google Doc on planning lenses, plates and shot coverage.",
+          "summaryZh": "作者公开的镜头、场景底图和镜头覆盖规划文档。",
+          "url": "https://docs.google.com/document/d/1vO1t4o72tMbPXpBxbDCWCNAEBvbKeMGqGHS3-RqhyTw/edit?usp=sharing"
+        }
+      ],
+      "imageUrl": "https://pbs.twimg.com/amplify_video_thumb/2123718924462440448/img/uFE6-opxak6EJVZ5.jpg",
+      "resources": [
+        {
+          "label": "Creator’s LENS skill document",
+          "labelEn": "Creator’s LENS skill document",
+          "labelZh": "作者公开的 LENS 技能原文",
+          "url": "https://docs.google.com/document/d/1vO1t4o72tMbPXpBxbDCWCNAEBvbKeMGqGHS3-RqhyTw/edit"
+        },
+        {
+          "label": "Part I breakdown",
+          "labelEn": "Part I breakdown",
+          "labelZh": "第一部制作拆解",
+          "url": "https://x.com/PJaccetturo/status/2121249226575511854"
+        }
+      ]
+    },
+    {
+      "id": "pjace-x-2121611611286716750",
+      "titleEn": "Nexus · Character Voice Lock for Seedance",
+      "titleZh": "《Nexus》｜用 Character Voice Lock 保持角色声音一致",
+      "date": "2026-11-14",
+      "summaryEn": "PJ’s follow-up shares a Claude skill for holding each character’s accent, timbre and delivery steady across Seedance clips. Treat voice direction as reusable character metadata rather than rewriting it for every shot.",
+      "summaryZh": "PJ 另发一帖分享 Claude 技能：将角色口音、音色和说话方式写成可重复使用的声音设定，带入每段 Seedance 生成，而不是逐镜头重写。",
+      "tags": [
+        "X",
+        "Nexus",
+        "Claude",
+        "Seedance",
+        "sound",
+        "continuity"
+      ],
+      "url": "https://x.com/PJaccetturo/status/2121611611286716750",
+      "category": "workflow",
+      "access": "public",
+      "skills": [
+        {
+          "labelEn": "Character Voice Lock",
+          "labelZh": "角色声音一致性",
+          "summaryEn": "Anchor delivery and tone to the same voice reference between shots.",
+          "summaryZh": "用同一段声音参考约束不同镜头的语气和音色。",
+          "url": "https://docs.google.com/document/d/1vY5tu8qaQG4elTXmgoS5qy5-bJ1o8uu6K2Esh7U1lQE/edit"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Creator’s reply sharing the skill",
+          "labelEn": "Creator’s reply sharing the skill",
+          "labelZh": "作者分享技能的原帖回复",
+          "url": "https://x.com/PJaccetturo/status/2121611612989612162"
+        },
+        {
+          "label": "Voice Lock document (linked original)",
+          "labelEn": "Voice Lock document (linked original)",
+          "labelZh": "Voice Lock 文档入口（作者原链接）",
+          "url": "https://docs.google.com/document/d/1vY5tu8qaQG4elTXmgoS5qy5-bJ1o8uu6K2Esh7U1lQE/edit"
+        },
+        {
+          "label": "Part I audio examples",
+          "labelEn": "Part I audio examples",
+          "labelZh": "第一部的声音案例",
+          "url": "https://x.com/PJaccetturo/status/2121249226575511854"
+        }
+      ],
+      "imageUrl": "assets/pjace/2121611611286716750.svg",
+      "imageKind": "illustration",
+      "imageAltEn": "Three speech-wave strips with matching beats",
+      "imageAltZh": "带有同一节拍标记的三条声波"
+    },
+    {
+      "id": "pjace-x-2121249226575511854",
+      "titleEn": "Nexus: Prison Break, Part I · Asset development and on-screen sound",
+      "titleZh": "《Nexus：越狱》第一部｜素材开发与画内声音",
+      "date": "2026-11-13",
+      "summaryEn": "Build a reusable inventory of characters, vehicles and props before animation. The example prompts connect dialogue and specific sound effects to timed shots and leave out generated music; the production budget announced in the thread covers all three parts.",
+      "summaryZh": "生成前盘点角色、载具和道具，先迭代出可复用的视觉素材。实例把对白与具体音效放入分秒明确的镜头，排除模型自加配乐。原帖所报预算覆盖三部，不是本段的单独开销。",
+      "tags": [
+        "X",
+        "Nexus",
+        "Dreamina",
+        "Seedream",
+        "sound",
+        "pipeline"
+      ],
+      "url": "https://x.com/PJaccetturo/status/2121249226575511854",
+      "category": "workflow",
+      "access": "public",
+      "skills": [],
+      "imageUrl": "https://pbs.twimg.com/amplify_video_thumb/2121128560639492096/img/eBI-9HBDQn2x_Mlm.jpg",
+      "resources": [
+        {
+          "label": "Separate character-voice skill",
+          "labelEn": "Separate character-voice skill",
+          "labelZh": "角色声音一致性的独立技能",
+          "url": "https://x.com/PJaccetturo/status/2121611611286716750"
+        },
+        {
+          "label": "Part II: lenses and camera coverage",
+          "labelEn": "Part II: lenses and camera coverage",
+          "labelZh": "第二部：镜头与多机位覆盖",
+          "url": "https://x.com/PJaccetturo/status/2123785938186711183"
+        }
+      ]
+    },
+    {
+      "id": "pjace-x-2116160696971088319",
+      "titleEn": "Nexus: Dino Demolition Squad · Block first, direct performance second",
+      "titleZh": "《Nexus：恐龙爆破小队》｜先搭空间，再调表演",
+      "date": "2026-10-30",
+      "summaryEn": "Director Chris Capel separates layout and performance: rough Maya geometry fixes scale and camera, a coverage pass yields usable stills, and those stills anchor separate Seedance performance passes.",
+      "summaryZh": "导演 Chris Capel 把空间与表演拆开：用 Maya 灰模确定比例与机位，先生成一轮多角度镜头，挑出构图合适的帧，再以这些帧为起点单独生成表演。",
+      "tags": [
+        "X",
+        "Nexus",
+        "Maya",
+        "Seedance",
+        "blocking"
+      ],
+      "url": "https://x.com/PJaccetturo/status/2116160696971088319",
+      "category": "workflow",
+      "access": "public",
+      "skills": [],
+      "imageUrl": "https://pbs.twimg.com/amplify_video_thumb/2116043488785829888/img/qodRK5rB9BBFo6UP.jpg",
+      "resources": [
+        {
+          "label": "Chris Capel’s production guide",
+          "labelEn": "Chris Capel’s production guide",
+          "labelZh": "导演 Chris Capel 的制作指南",
+          "url": "https://docs.google.com/document/d/1sZIV0170Io7i9TxAZn5LIfymvCbVRlLErPbS3vJREQk/edit"
+        },
+        {
+          "label": "Director and story credits in PJ’s thread",
+          "labelEn": "Director and story credits in PJ’s thread",
+          "labelZh": "PJ 原帖串中的导演与故事署名",
+          "url": "https://x.com/PJaccetturo/status/2116160697449284049"
+        },
+        {
+          "url": "https://x.com/PJaccetturo/status/2116160709180723486",
+          "labelZh": "导演工作流详细长帖",
+          "labelEn": "Detailed directing thread"
+        }
+      ]
+    },
+    {
+      "id": "pjace-x-2112899203701547153",
+      "titleEn": "Nexus · Claude, Blender and storyboard stills for Seedance",
+      "titleZh": "《Nexus》｜Claude 驱动 Blender，用静帧分镜控制 Seedance",
+      "date": "2026-10-21",
+      "summaryEn": "Use Claude to build Blender staging, but give Seedance storyboard screenshots rather than a rigid animation reference. This keeps the intended scale and blocking while allowing freer camera motion and cuts.",
+      "summaryZh": "让 Claude 用 Blender 搭出调度，再把关键帧截图作为分镜图交给 Seedance，而不直接提交生硬的预演视频。这样既保留尺度和走位，也给镜头运动与剪切留出空间。",
+      "tags": [
+        "X",
+        "Nexus",
+        "Claude",
+        "Blender",
+        "Dreamina",
+        "storyboard"
+      ],
+      "url": "https://x.com/PJaccetturo/status/2112899203701547153",
+      "category": "workflow",
+      "access": "public",
+      "skills": [
+        {
+          "label": "Nexus 3D Workflow",
+          "summaryEn": "Public companion document linked directly by PJ.",
+          "summaryZh": "PJ 原帖直接链接的公开 3D 工作流文档。",
+          "url": "https://docs.google.com/document/d/1MXARcTpDhzahT_r2LV974MfeOGaJFEZsaZujMqpTQSU/edit?usp=sharing"
+        }
+      ],
+      "resources": [
+        {
+          "label": "Visual behind-the-scenes reply",
+          "labelEn": "Visual behind-the-scenes reply",
+          "labelZh": "含幕后演示的原帖回复",
+          "url": "https://x.com/PJaccetturo/status/2112899204448207053"
+        },
+        {
+          "label": "Original 3D workflow guide",
+          "labelEn": "Original 3D workflow guide",
+          "labelZh": "作者的 3D 工作流指南",
+          "url": "https://docs.google.com/document/d/1MXARcTpDhzahT_r2LV974MfeOGaJFEZsaZujMqpTQSU/edit"
+        },
+        {
+          "label": "Oct 23 workflow document update",
+          "labelEn": "Oct 23 workflow document update",
+          "labelZh": "10 月 23 日更新导览",
+          "url": "https://x.com/PJaccetturo/status/2113616438954996141"
+        },
+        {
+          "label": "Oct 2 early Blender workflow",
+          "labelEn": "Oct 2 early Blender workflow",
+          "labelZh": "10 月 2 日 Blender 工作流早期版",
+          "url": "https://x.com/PJaccetturo/status/2106010057917805053"
+        }
+      ],
+      "imageUrl": "assets/pjace/2112899203701547153.svg",
+      "imageKind": "illustration",
+      "imageAltEn": "Wireframe cube and camera framing guides",
+      "imageAltZh": "线框立方体与取景框"
+    },
+    {
+      "id": "pjace-x-2100218143625073088",
+      "titleEn": "Nexus: Sky Line Heist · Seedance shot prompts and animation workflow",
+      "titleZh": "《Nexus：天际劫案》｜Seedance 分镜提示与动画工作流",
+      "date": "2026-09-16",
+      "summaryEn": "The Sky Line Heist breakdown presents a reusable Claude prompt template and Dreamina examples. Break scenes into timed cuts, assign each reference a specific job and spell out the aspects that must remain consistent.",
+      "summaryZh": "以《天际劫案》为例，PJ 分享可复用的 Claude 动画提示模板和 Dreamina 实例：按时间拆成多个镜头，明确素材各自控制什么，再写出不能漂移的连续性约束。",
+      "tags": [
+        "X",
+        "Nexus",
+        "Claude",
+        "Dreamina",
+        "Seedance",
+        "coverage"
+      ],
+      "url": "https://x.com/PJaccetturo/status/2100218143625073088",
+      "category": "workflow",
+      "access": "public",
+      "skills": [
+        {
+          "labelEn": "Nexus Animation Skill",
+          "labelZh": "Nexus 动画制作",
+          "summaryEn": "Use the creator’s animation workflow and its reference conventions to organize shot batches.",
+          "summaryZh": "参考作者整理动画镜头和参考素材的方法。",
+          "url": "https://docs.google.com/document/d/1AOvTkVfawm0OdEWNsFGUPhLvQNCgeYqpD-1uwP6mMRI/edit"
+        }
+      ],
+      "imageUrl": "https://pbs.twimg.com/amplify_video_thumb/2100095141054939137/img/7Zo4uMnk-6yfF3Cx.jpg",
+      "resources": [
+        {
+          "label": "Animation skill announcement in the thread",
+          "labelEn": "Animation skill announcement in the thread",
+          "labelZh": "原帖串的动画技能公告",
+          "url": "https://x.com/PJaccetturo/status/2100218148624671171"
+        },
+        {
+          "label": "Original Nexus animation skill guide",
+          "labelEn": "Original Nexus animation skill guide",
+          "labelZh": "Nexus 动画技能原文",
+          "url": "https://docs.google.com/document/d/1AOvTkVfawm0OdEWNsFGUPhLvQNCgeYqpD-1uwP6mMRI/edit"
+        },
+        {
+          "label": "Dreamina Canvas project walkthrough",
+          "labelEn": "Dreamina Canvas project walkthrough",
+          "labelZh": "Dreamina Canvas 项目导览",
+          "url": "https://x.com/PJaccetturo/status/2102050250609578308"
+        }
+      ]
+    },
+    {
+      "id": "pjace-x-2084717165387858371",
+      "titleEn": "Hell Grind · PJ Ace’s 10-step digest of Higgsfield’s workflow",
+      "titleZh": "《Hell Grind》｜PJ Ace 整理的 10 步制作流程",
+      "date": "2026-08-04",
+      "summaryEn": "PJ Ace distills Higgsfield’s published production process into a 10-step digest. Start with reusable character and location references, map each scene’s geography to keep camera cuts coherent, and direct performance through observable actions. This is PJ Ace’s reading guide, not Higgsfield’s own tutorial.",
+      "summaryZh": "PJ Ace 把 Higgsfield 公开的制作流程整理成 10 步：先准备可复用的角色与场景参考，再用场景平面关系保持换机位时的空间连贯，并用可见的身体动作指导表演。这是 PJ Ace 的导读，不是 Higgsfield 的原版教程。",
+      "tags": [
+        "X",
+        "Hell Grind",
+        "Higgsfield",
+        "Seedance",
+        "Continuity",
+        "Performance"
+      ],
+      "url": "https://x.com/PJaccetturo/status/2084717165387858371",
+      "category": "workflow",
+      "access": "public",
+      "skills": [],
+      "resources": [
+        {
+          "label": "Readable thread archive",
+          "labelEn": "Readable thread archive",
+          "labelZh": "可读原帖存档",
+          "url": "https://threadreaderapp.com/scrolly/2084717165387858371"
+        },
+        {
+          "label": "Original Higgsfield project (separate source)",
+          "labelEn": "Original Higgsfield project (separate source)",
+          "labelZh": "Higgsfield 官方项目（独立来源）",
+          "url": "https://higgsfield.ai/@higgsfield.studio/projects/hell-grind"
+        }
+      ],
+      "imageUrl": "assets/pjace/2084717165387858371.svg",
+      "imageAltEn": "Editorial floor plan showing two cameras and landmarks in a shared scene",
+      "imageAltZh": "教程主题示意图：在同一个场景平面图上标出两个机位和场景锚点",
+      "imageKind": "illustration"
+    },
+    {
+      "id": "pjace-x-2084508865400320018",
+      "titleEn": "One-take filmmaking with Seedance 2.5",
+      "titleZh": "Seedance 2.5 一镜到底实战",
+      "date": "2026-08-04",
+      "summaryEn": "A community-example-based guide to planning a continuous 30-second camera move. Divide action into timed stages, define the end of each beat and identify what must stay consistent across the whole take.",
+      "summaryZh": "用案例拆解如何设计一条约 30 秒的连续镜头：把动作分成有时长的段落，明确每一段的结束状态，并约束整条镜头里必须保持不变的元素。",
+      "tags": [
+        "X",
+        "Seedance",
+        "one-take",
+        "camera",
+        "prompting"
+      ],
+      "url": "https://x.com/PJaccetturo/status/2084508865400320018",
+      "category": "video",
+      "access": "public",
+      "skills": [],
+      "imageUrl": "assets/pjace/2084508865400320018.svg",
+      "imageKind": "illustration",
+      "imageAltEn": "An unbroken camera path through four time markers",
+      "imageAltZh": "一条穿过四个时间标记的不间断运镜路线"
+    },
+    {
+      "id": "pjace-x-2083244298959798629",
+      "titleEn": "Nexus · Explore angles in 30 seconds, then anchor the best frames",
+      "titleZh": "《Nexus》实战｜先用 30 秒探索机位，再锁定关键帧",
+      "date": "2026-07-31",
+      "summaryEn": "PJ Ace shows how the Nexus team combined a shot list with character and location references, then used one 30-second Dreamina Seedance 2.5 generation to explore several angles. Theo Dudley’s trick: save the best frames from that exploratory pass and feed them back as anchors for a more deliberate sequence.",
+      "summaryZh": "PJ Ace 用《Nexus》示范：把镜头清单、角色图和场景图交给 Dreamina Seedance 2.5，先生成一条 30 秒素材探索不同机位。Theo Dudley 的做法是截下首轮效果最好的画面，再把它们作为参考锚点，细化下一轮的镜头段落。",
+      "tags": [
+        "X",
+        "Nexus",
+        "Dreamina",
+        "Seedance",
+        "Shot coverage",
+        "Anchor frames"
+      ],
+      "url": "https://x.com/PJaccetturo/status/2083244298959798629",
+      "category": "video",
+      "access": "public",
+      "skills": [],
+      "resources": [
+        {
+          "label": "Readable thread archive",
+          "labelEn": "Readable thread archive",
+          "labelZh": "可读原帖存档",
+          "url": "https://threadreaderapp.com/thread/2083244298959798629"
+        }
+      ],
+      "imageUrl": "https://pbs.twimg.com/amplify_video_thumb/2083092567558938624/img/qobGXZBqsHe8Nunx.jpg",
+      "imageAltEn": "The Nexus thread’s video poster: a red young dragon in a snowy camp",
+      "imageAltZh": "《Nexus》原帖视频封面：雪地营地中的红色幼龙",
+      "imageSourceUrl": "https://threadreaderapp.com/thread/2083244298959798629"
+    },
+    {
+      "id": "pjace-x-2073025039000277082",
+      "titleEn": "Independence Day 1776 · Script-to-keyframe workflow with Utopai PAI",
+      "titleZh": "《独立日 1776》｜Utopai PAI 从剧本到关键帧",
+      "category": "workflow",
+      "summaryEn": "A satirical alternate-history short makes a practical case for script-driven production. PAI parses a screenplay into shots, stores recurring character identities, and proposes keyframes for humans to select and refine before animation.",
+      "summaryZh": "借一支戏仿历史的短片演示剧本驱动的流程：PAI 将剧本拆为场景和镜头，保存可复用角色身份，并生成关键帧候选，由团队选帧、细化后再做动画。",
+      "url": "https://x.com/PJaccetturo/status/2073025039000277082",
+      "date": "2026-07-03",
+      "access": "public",
+      "imageUrl": "https://pbs.twimg.com/amplify_video_thumb/2073020796856102912/img/0aCcW2GLOXpXXm93.jpg",
+      "tags": [
+        "X",
+        "Utopai PAI",
+        "keyframes",
+        "script breakdown",
+        "case study"
+      ],
+      "skills": []
+    },
+    {
+      "id": "pjace-x-nexus-dreamina-five-tips",
+      "titleEn": "NEXUS: Five Dreamina Workflow Tips",
+      "titleZh": "NEXUS：Dreamina 制作流程的五个实用技巧",
+      "date": "2026-06-23",
+      "summaryEn": "PJ’s follow-up distills the team’s Dreamina workflow into a quick creator-led breakdown: consider several looks, turn the chosen designs into references, and carry selected images into animation.",
+      "summaryZh": "PJ 用简短视频复盘团队的 Dreamina 工作流：先探索多个方案，再把选中的设计做成参考，最后用挑出的静帧指导动画。",
+      "tags": [
+        "X",
+        "NEXUS",
+        "Dreamina",
+        "Seedream",
+        "Seedance",
+        "Character Consistency"
+      ],
+      "url": "https://x.com/PJaccetturo/status/2069552254676545909",
+      "category": "Workflow",
+      "access": "public",
+      "skills": [
+        {
+          "label": "Approve before animating",
+          "summaryEn": "Do not spend motion-generation time on looks that have not been locked.",
+          "summaryZh": "在动态生成之前先确认视觉设计，不把动画时间花在方向尚未确定的素材上。"
+        }
+      ],
+      "imageUrl": "assets/pjace/nexus-dreamina-five-tips.svg",
+      "imageKind": "illustration",
+      "imageAltEn": "Five look cards with one selected as a visual reference",
+      "imageAltZh": "五张风格测试卡，其中一张被选为参考"
+    },
+    {
+      "id": "pjace-x-2054926128314450129",
+      "titleEn": "The Chronicles of Bone · Seven steps from Kavan’s masterclass",
+      "titleZh": "《The Chronicles of Bone》｜Kavan 大师课的七步拆解",
+      "date": "2026-05-14",
+      "summaryEn": "PJ condenses Kavan’s Magnific masterclass into a seven-step breakdown of how he developed an original series. The thread also points to a short video overview; separate from PJ’s Gossip Goblin case study.",
+      "summaryZh": "PJ 将 Kavan 的 Magnific 大师课整理为七步，拆解原创系列《The Chronicles of Bone》的制作过程，另附短视频概览。这不是 Gossip Goblin 的《The Patchwright》案例。",
+      "tags": [
+        "X",
+        "Magnific",
+        "Kavan",
+        "original series",
+        "case study"
+      ],
+      "url": "https://x.com/PJaccetturo/status/2054926128314450129",
+      "category": "workflow",
+      "access": "public",
+      "skills": [],
+      "imageUrl": "https://pbs.twimg.com/amplify_video_thumb/2051723291984105472/img/J_bjPbuorY-Ofk5e.jpg",
+      "resources": [
+        {
+          "label": "PJ Ace’s 89-second video breakdown",
+          "labelEn": "PJ Ace’s 89-second video breakdown",
+          "labelZh": "PJ Ace 的 89 秒视频拆解",
+          "url": "https://www.youtube.com/watch?v=L8k5rc20pYc"
+        }
+      ]
+    },
+    {
+      "id": "pjace-patchwright",
+      "titleEn": "Gossip Goblin’s Crazy Workflow for Building Original Worlds (200M+ Views)",
+      "titleZh": "Gossip Goblin 如何打造原创世界：《The Patchwright》制作访谈",
+      "url": "https://pjace.beehiiv.com/p/gossip-goblin-s-crazy-workflow-for-building-original-worlds-200m-views",
+      "category": "Interview",
+      "access": "public",
+      "date": "2026-05-13",
+      "summaryEn": "Zach London explains how an existing story bible, location look development and deliberately constructed shots shaped The Patchwright. The production mixed generated visuals with human performers, editing and custom sound.",
+      "summaryZh": "扎克·伦敦以《The Patchwright》为例，讲述如何用既有世界观设定、场景视觉开发和逐镜构图撑起一部短片。生成画面之外，真人配音、剪辑和声音设计同样关键。",
+      "tags": [
+        "Worldbuilding",
+        "Kling",
+        "Midjourney",
+        "Nano Banana"
+      ],
+      "skills": [
+        {
+          "label": "World bible",
+          "summaryEn": "Build up characters, objects and lettering before the film so that individual scenes inherit a coherent world.",
+          "summaryZh": "开拍前积累角色、道具与文字系统，让每场戏都落在同一个世界里。"
+        },
+        {
+          "label": "Visual anchors",
+          "summaryEn": "Choose a few defining frames for each place before filling the intervening shots.",
+          "summaryZh": "先确定每个地点的关键画面，再补齐中间镜头。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/380f2fbc-4f54-4d0d-bab7-5cfd14619f72/1.jpeg?t=1778686277",
+      "resources": [
+        {
+          "url": "https://x.com/PJaccetturo/status/2054567105924899147",
+          "labelZh": "《The Patchwright》完整制作长帖",
+          "labelEn": "The Patchwright: full X breakdown"
+        }
+      ]
+    },
+    {
+      "id": "pjace-wonder-sessions-ai-film-workshop",
+      "titleEn": "PJ Ace: Full AI Film Production Workshop | Wonder Sessions",
+      "titleZh": "Wonder Sessions × PJ Ace｜AI 影片制作全流程工作坊",
+      "date": "2026-05-10",
+      "summaryEn": "In this May 10 replay hosted by Wonder Studios, PJ Ace walks through real AI commercials from brief to final cut. Study his use of Seedance 2.0 for multi-shot scenes, character continuity and production references. Cover: Wonder Studios’ event artwork.",
+      "summaryZh": "在 Wonder Studios 5 月 10 日发布的公开回放中，PJ Ace 以真实的 AI 广告为例，拆解从接收客户简报到最终剪辑的流程。重点看他如何用 Seedance 2.0 制作多镜头段落、保持角色一致，并为不同镜头选择参考素材。配图：主办方活动封面。",
+      "tags": [
+        "Wonder Studios",
+        "YouTube",
+        "Seedance 2.0",
+        "commercial production",
+        "multi-shot",
+        "character continuity"
+      ],
+      "url": "https://www.youtube.com/watch?v=ttgNFJ25xfU",
+      "category": "workflow",
+      "access": "public",
+      "skills": [],
+      "imageUrl": "https://images.lumacdn.com/uploads/nf/dcd4ec1d-ae5a-48e5-801c-980dba633ea9.png",
+      "imageAltEn": "Wonder Studios’ official event artwork for its PJ Ace production workshop",
+      "imageAltZh": "Wonder Studios 与 PJ Ace 的制作工作坊活动原封面",
+      "resources": [
+        {
+          "label": "Wonder Studios’ original event listing",
+          "labelEn": "Wonder Studios’ original event listing",
+          "labelZh": "Wonder Studios 原活动页",
+          "url": "https://luma.com/wulz0x6z"
+        }
+      ]
+    },
+    {
+      "id": "pjace-seedance-two-films",
+      "titleEn": "You’re using Seedance 2.0 wrong (try this massive time-saver instead)",
+      "titleZh": "Seedance 2.0：Hellgrind 与 Mork 的制作流程",
+      "url": "https://pjace.beehiiv.com/p/you-re-using-seedance-2-0-wrong-try-this-massive-time-saver-instead",
+      "category": "Workflow",
+      "access": "public",
+      "date": "2026-04-25",
+      "summaryEn": "Two Higgsfield production cases illustrate how directors prepare references, coordinate scenes and use Seedance 2.0 for coverage. Hellgrind and Mork offer different approaches to managing a shared world and edit.",
+      "summaryZh": "两部 Higgsfield 作品展示了导演如何准备参考素材、协作推进场次，并用 Seedance 2.0 补齐镜头。《Hellgrind》和《Mork》在世界管理和剪辑协作上各有做法。",
+      "tags": [
+        "Seedance 2.0",
+        "Higgsfield",
+        "Blender",
+        "Claude",
+        "Figma",
+        "Resolve"
+      ],
+      "skills": [
+        {
+          "label": "Blocking before generation",
+          "summaryEn": "Use rough spatial layouts to clarify where people stand and move before generating detailed shots.",
+          "summaryZh": "先用简化空间图确定站位和走位，再生成精细画面。"
+        },
+        {
+          "label": "Parallel editing",
+          "summaryEn": "Let scene teams work independently while a lead editor retains responsibility for the full cut.",
+          "summaryZh": "场次可以并行制作，但由一位主剪辑统筹全片。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e59e9f8d-b404-4ee7-a662-1ff8c92b248d/HGHsCmhbUAEHanQ.png?t=1777140321",
+      "resources": [
+        {
+          "url": "https://x.com/PJaccetturo/status/2045180107971805578",
+          "labelZh": "《Hellgrind》制作流程长帖",
+          "labelEn": "Hellgrind production thread"
+        },
+        {
+          "url": "https://x.com/PJaccetturo/status/2046290571355156879",
+          "labelZh": "《Mork》制作流程长帖",
+          "labelEn": "Mork production thread"
+        }
+      ]
+    },
+    {
+      "id": "pjace-x-2039747485263176156",
+      "titleEn": "AI on the Lot · The Impossible Commute ad in seven steps",
+      "titleZh": "AI on the Lot｜七步拆解《Impossible Commute》活动广告",
+      "date": "2026-04-02",
+      "summaryEn": "A practical framework for a short event spot built as a fast-moving Los Angeles chase. Start with the brief and one unifying concept, organize keyframes by locations and modes of transport, and use those references for Seedance video.",
+      "summaryZh": "以一支洛杉矶追逐戏为例，拆解活动广告的制作：从 brief 出发确定统一创意，用关键帧网格组织地标与不同交通工具，再交给 Seedance 生成视频。",
+      "tags": [
+        "X",
+        "Seedance 2.0",
+        "Nano Banana Pro",
+        "advertising",
+        "keyframes"
+      ],
+      "url": "https://x.com/PJaccetturo/status/2039747485263176156",
+      "category": "workflow",
+      "access": "public",
+      "skills": [],
+      "imageUrl": "https://pbs.twimg.com/amplify_video_thumb/2039742777622409218/img/VZ9Mm11ctRM-YjO8.jpg"
+    },
+    {
+      "id": "pjace-seedance-red-rising",
+      "titleEn": "The Ultimate Seedance 2.0 Guide to making Viral Films",
+      "titleZh": "Seedance 2.0 实例：从《Red Rising》段落到概念预告",
+      "url": "https://pjace.beehiiv.com/p/the-ultimate-seedance-2-0-guide-to-making-viral-films",
+      "category": "Workflow",
+      "access": "public",
+      "date": "2026-03-18",
+      "summaryEn": "A Red Rising teaser serves as PJ’s example of condensing source material, exploring looks with Luma’s agent and using selected frames as Seedance motion references.",
+      "summaryZh": "PJ 用《Red Rising》概念预告说明如何压缩原著段落、用 Luma 的代理探索画面，以及怎样挑选能指导 Seedance 动态生成的参考帧。",
+      "tags": [
+        "Seedance 2.0",
+        "Luma",
+        "Shot Planning",
+        "Adaptation"
+      ],
+      "skills": [
+        {
+          "label": "Scene compression",
+          "summaryEn": "Choose the lines and actions that carry the dramatic turn before planning coverage.",
+          "summaryZh": "先保留真正推动戏剧转折的台词和动作，再安排镜头。"
+        },
+        {
+          "label": "Keyframe selection",
+          "summaryEn": "Curate reference stills for framing, character cohesion and geography before motion tests.",
+          "summaryZh": "动态测试前，先按构图、角色一致性和空间关系挑选参考帧。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/11371b93-fea2-48af-ae85-0e2231d7eef3/HCrAioGawAEybb6.jpeg?t=1773860685",
+      "resources": [
+        {
+          "url": "https://x.com/PJaccetturo/status/2029656107434795323",
+          "labelZh": "《Red Rising》预告完整工作流",
+          "labelEn": "Red Rising: full workflow"
+        }
+      ]
+    },
+    {
+      "id": "pjace-grok-super-bowl",
+      "titleEn": "I think I made an official Super Bowl commercial?",
+      "titleZh": "Grok 超级碗广告征集：一次快速参赛复盘",
+      "url": "https://pjace.beehiiv.com/p/i-think-i-made-an-official-super-bowl-commercial",
+      "category": "Case Study",
+      "access": "public",
+      "date": "2026-02-08",
+      "summaryEn": "PJ recounts making a speculative Grok spot for an X-hosted contest and says it placed third. The post is a creator update, not evidence that the entry ran as a paid Super Bowl TV spot.",
+      "summaryZh": "PJ 回顾为 X 举办的征集活动制作 Grok 广告提案，并称作品获得第三名。这是一篇参赛纪实，不能据此认定作品作为超级碗电视广告播出。",
+      "tags": [
+        "Grok",
+        "Pitch",
+        "Trailer References"
+      ],
+      "skills": [
+        {
+          "label": "Reference-led sprint",
+          "summaryEn": "Pick a clear tonal reference when you have very little time to communicate a concept.",
+          "summaryZh": "制作时间紧时，先选一个能快速统一叙事语气的标杆。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d6851529-ede4-4701-ad3a-372e8d884450/IMG_1467_copy.png?t=1770588314"
+    },
+    {
+      "id": "pjace-zelda-fan-film",
+      "titleEn": "I regret nothing except reading the comments",
+      "titleZh": "《塞尔达》粉丝短片：角色参考与四格镜头",
+      "url": "https://pjace.beehiiv.com/p/i-regret-nothing-except-reading-the-comments",
+      "category": "Workflow",
+      "access": "public",
+      "date": "2026-01-09",
+      "summaryEn": "PJ uses an unofficial Zelda fan film to discuss reusable references, planning in small groups of shots and refining stills before animation.",
+      "summaryZh": "PJ 以非官方《塞尔达》粉丝短片为例，分享如何重复使用角色与风格参考、成组规划镜头，并在做动态之前修整静帧。",
+      "tags": [
+        "Nano Banana Pro",
+        "Freepik",
+        "Shot Planning",
+        "Character Consistency"
+      ],
+      "skills": [
+        {
+          "label": "Four-frame coverage",
+          "summaryEn": "Plan a small set of connected angles together and assess them as one scene.",
+          "summaryZh": "把互有关联的几个机位放在一起规划，作为一个场次整体检查。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/697c85cc-e2be-4aa6-a330-d043c846965f/Screenshot_2026-01-09_at_5.32.57_PM.png?t=1768010073",
+      "resources": [
+        {
+          "url": "https://x.com/PJaccetturo/status/2008559114704875888",
+          "labelZh": "《塞尔达》粉丝短片五步制作长帖",
+          "labelEn": "Zelda fan film: five-step X thread"
+        }
+      ]
+    },
+    {
+      "id": "pjace-2025-workflow",
+      "titleEn": "2025’s top AI cheat codes to 10x your videos",
+      "titleZh": "2025 年度复盘：AI 影像从分镜到动画",
+      "url": "https://pjace.beehiiv.com/p/2025-s-top-ai-cheat-codes-to-10x-your-videos",
+      "category": "Workflow",
+      "access": "public",
+      "date": "2025-12-26",
+      "summaryEn": "A year-end workflow overview follows a narrative premise through shot organization, character references, multi-panel image exploration and animation.",
+      "summaryZh": "这篇年度回顾用一个叙事点子串起镜头整理、角色参考、多格静帧探索和动画生成。",
+      "tags": [
+        "Nano Banana Pro",
+        "Character Sheets",
+        "Storyboarding",
+        "AI Filmmaking"
+      ],
+      "skills": [
+        {
+          "label": "Reference economy",
+          "summaryEn": "Start with a clear close-up and wide view rather than creating every character angle before you know what the scene needs.",
+          "summaryZh": "先做清楚的特写和全身参考，不必在镜头需求明确之前穷举角色角度。"
+        },
+        {
+          "label": "Coverage comparison",
+          "summaryEn": "Compare image layouts by how well they preserve both face detail and spatial continuity.",
+          "summaryZh": "比较不同画面布局时，同时看脸部细节与空间连续性。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/10b8d4ac-d4f3-4363-9f86-67dbe6645aac/Screenshot_2025-12-17_at_9.51.29_PM.png?t=1766610111",
+      "resources": [
+        {
+          "url": "https://x.com/PJaccetturo/status/2002777819903062060",
+          "labelZh": "电影节短片流程原帖",
+          "labelEn": "Film festival short: original workflow thread"
+        }
+      ]
+    },
+    {
+      "id": "pjace-qatar-airways",
+      "titleEn": "Qatar Airways: Making two ads in 14 hours at 30,000 feet",
+      "titleZh": "卡塔尔航空：机上协作制作两支广告",
+      "url": "https://pjace.beehiiv.com/p/qatar-airways",
+      "category": "Case Study",
+      "access": "public",
+      "date": "2025-11-19",
+      "summaryEn": "This production diary describes a two-spot in-flight challenge in which a prepared brief, real airport and cabin references and distributed teamwork supported fast delivery.",
+      "summaryZh": "这篇制作纪实记录了在飞行途中完成两支广告的挑战。已有的创意简报、真实机场与机舱参考，以及团队远程并行，都是能快速交付的前提。",
+      "tags": [
+        "Veo 3.1",
+        "Figma",
+        "Google",
+        "After Effects",
+        "Brand Campaign"
+      ],
+      "skills": [
+        {
+          "label": "Brand fidelity",
+          "summaryEn": "Photograph the real environment and collect approved references rather than relying on a model to guess the details.",
+          "summaryZh": "拍摄真实环境并准备获准使用的参考，别让模型猜测品牌和场景细节。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/90911539-0d87-45d0-9b48-f1627d6bfe3b/Screenshot_2025-11-18_at_7.31.04_AM.png?t=1763602732",
+      "resources": [
+        {
+          "url": "https://x.com/PJaccetturo/status/1990810026819350871",
+          "labelZh": "卡塔尔航空广告完整流程",
+          "labelEn": "Qatar Airways: full workflow"
+        }
+      ]
+    },
+    {
+      "id": "pjace-x-wander",
+      "titleEn": "Wander: a haunted vacation-rental commercial",
+      "titleZh": "Wander 闹鬼度假广告：写角色、定调、再生成表演",
+      "date": "2025-10-15",
+      "summaryEn": "An actual client ad, directed by Theo Dudley. The team developed three recurring characters in a treatment, locked its first frames and character look, combined generated animation with directed human performance, and recalibrated an over-the-top first cut with the client.",
+      "summaryZh": "Theo Dudley 执导的真实客户广告。先用创作方案锁定荒诞但不吓人的调性，再建立三个可复用角色、制作起始帧、混合真人表演与生成效果，最后和客户一起收住初剪中过火的元素。",
+      "tags": [
+        "X",
+        "commercial",
+        "performance",
+        "visual-development",
+        "postproduction",
+        "Figma",
+        "Nano Banana",
+        "Veo 3.1",
+        "Seedance",
+        "Kling"
+      ],
+      "url": "https://x.com/PJaccetturo/status/1978482410145628256",
+      "category": "Workflow",
+      "access": "unverified",
+      "skills": [],
+      "imageUrl": "assets/pjace/wander.svg",
+      "imageKind": "illustration",
+      "imageAltEn": "A remote rental house with a single lit window",
+      "imageAltZh": "一栋偏僻民宿，只有一扇窗还亮着"
+    },
+    {
+      "id": "pjace-x-sora2-collage",
+      "titleEn": "Sora 2 storyboard collage for anime continuity",
+      "titleZh": "Sora 2：用角色与环境拼贴控制动画一致性",
+      "date": "2025-10-04",
+      "summaryEn": "The historical trick is to place character and environment references into one input image before prompting a multi-shot animation. This is a narrow continuity demo, not a complete episode-making course; study the input-control idea rather than expecting the same legacy product to be available.",
+      "summaryZh": "把角色和环境参考拼成一张输入图，再要求模型生成连续多镜头，减少角色和场景漂移。它是历史一致性技巧，而不是制作整集的完整课程；重点是复合参考的思路。",
+      "tags": [
+        "X",
+        "animation",
+        "character-consistency",
+        "reference-workflow",
+        "historical",
+        "Sora 2",
+        "Reference collage"
+      ],
+      "url": "https://x.com/PJaccetturo/status/1974576539225485751",
+      "category": "Workflow",
+      "access": "unverified",
+      "skills": [],
+      "imageUrl": "assets/pjace/sora2-collage.svg",
+      "imageKind": "illustration",
+      "imageAltEn": "Character and location panels combined into a storyboard input",
+      "imageAltZh": "人物和场景两张参考合成一个分镜输入"
+    },
+    {
+      "id": "pjace-x-live-action-anime-bts",
+      "titleEn": "Fictional live-action anime set BTS",
+      "titleZh": "虚构动漫真人片场：5–7 镜头的伪幕后短片",
+      "date": "2025-09-29",
+      "summaryEn": "Write 5–7 clearly staged shots in ChatGPT, generate film-set stills in Midjourney or Reve, vary angle and pose, and animate (PJ used/preferred Kling). This is a staged fiction format, not footage of an actual anime set.",
+      "summaryZh": "用 ChatGPT 规划 5–7 个片场镜头，经 Midjourney 或 Reve 出图、补机位与姿态，最后以 Kling 等工具生成动态。它是模拟的片场短片，不是真实幕后。",
+      "tags": [
+        "X",
+        "short-form",
+        "stylised-realism",
+        "mock-bts",
+        "animation",
+        "ChatGPT",
+        "Midjourney",
+        "Reve",
+        "Kling"
+      ],
+      "url": "https://x.com/PJaccetturo/status/1972705821072261402",
+      "category": "Workflow",
+      "access": "unverified",
+      "skills": [],
+      "imageUrl": "assets/pjace/live-action-anime-bts.svg",
+      "imageKind": "illustration",
+      "imageAltEn": "A clapperboard next to a floor light on a fictional set",
+      "imageAltZh": "虚构片场里的场记板和立式灯"
+    },
+    {
+      "id": "pjace-kled-launch",
+      "titleEn": "Grandma forgot her clothes and is doing drugs with college kids again",
+      "titleZh": "Kled 上线广告：用荒诞喜剧做品牌开场",
+      "url": "https://pjace.beehiiv.com/p/grandma-forgot-her-clothes-and-is-doing-drugs-with-college-kids-again",
+      "category": "Case Study",
+      "access": "public",
+      "date": "2025-09-25",
+      "summaryEn": "PJ describes a deliberately irreverent Kled launch spot, connecting the audience’s campus context with the product’s premise in a Veo 3 text-to-video production.",
+      "summaryZh": "PJ 拆解了一支刻意走荒诞喜剧路线的 Kled 上线广告：把目标受众的校园场景与产品卖点连起来，用 Veo 3 从文字生成镜头。",
+      "tags": [
+        "Veo 3",
+        "Text-to-Video",
+        "Comedy",
+        "Brand Campaign"
+      ],
+      "skills": [
+        {
+          "label": "Audience-led setting",
+          "summaryEn": "Choose a recognizable setting that makes the product premise feel relevant to its audience.",
+          "summaryZh": "让广告场景贴近受众，用他们熟悉的情境承接产品卖点。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/8655742a-abfa-49de-91cd-975931189dca/Screenshot_2025-09-25_at_9.23.37_AM.png?t=1758825610",
+      "resources": [
+        {
+          "url": "https://x.com/PJaccetturo/status/1971235393019457804",
+          "labelZh": "Kled 广告制作长帖",
+          "labelEn": "Kled: production thread"
+        }
+      ]
+    },
+    {
+      "id": "pjace-fantasy-sports-scroll",
+      "titleEn": "This is going to be the next HUGE trend in AI Video (and it’s going to put ESPN out of business)",
+      "titleZh": "Fantasy Sports Scroll：体育资讯如何做成奇幻周播节目",
+      "url": "https://pjace.beehiiv.com/p/call-me-crazy-but-this-is-the-future-of-espn-and-will-be-a-1m-ai-brand-next-year",
+      "category": "Case Study",
+      "access": "public",
+      "date": "2025-09-11",
+      "summaryEn": "Fantasy Sports Scroll translates live sports topics into a recurring fantasy-broadcast format. PJ describes how the team builds each episode around scripts, repeatable assets, voice work and a final edit.",
+      "summaryZh": "Fantasy Sports Scroll 把当周体育话题改编成固定更新的奇幻播报。PJ 介绍了节目如何把脚本、可复用素材、配音和剪辑串起来。",
+      "tags": [
+        "Runway Act-Two",
+        "Veo 3",
+        "Premiere Pro",
+        "Episodic"
+      ],
+      "skills": [
+        {
+          "label": "Repeatable format",
+          "summaryEn": "Fix the presenter roles and broadcast grammar so new stories can fit the same format each week.",
+          "summaryZh": "固定主播分工与播报语言，让每周不同的内容都能套进同一种节目结构。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/534f7d4b-990f-4df7-9513-bc51212b2e1b/Screenshot_2025-09-11_at_3.30.35_PM.png?t=1757599004",
+      "resources": [
+        {
+          "url": "https://x.com/PJaccetturo/status/1966136806652653826",
+          "labelZh": "《Fantasy Sports Scroll》发布与流程长帖",
+          "labelEn": "Fantasy Sports Scroll: release and workflow"
+        }
+      ]
+    },
+    {
+      "id": "pjace-x-origin",
+      "titleEn": "Origin Advisor: 2,000 years of financial mistakes",
+      "titleZh": "Origin 广告：如何把 2,000 年历史写进一支喜剧",
+      "date": "2025-09-09",
+      "summaryEn": "The Genre team turns a brand premise into historical comedy. Use a treatment as a client alignment step, give each era its own visual grammar, drive stills in Veo 3, and budget for directing performance and revising the edit.",
+      "summaryZh": "Genre 团队把客户简报做成跨时代的历史喜剧：先用方案统一调性，为时代分别搭视觉参考，用 Veo 3 动画，再用表演重选和剪辑重写把笑点推到位。",
+      "tags": [
+        "X",
+        "commercial",
+        "period-visuals",
+        "performance",
+        "editing",
+        "Reve",
+        "Gemini or ChatGPT",
+        "Veo 3",
+        "Premiere Pro"
+      ],
+      "url": "https://x.com/PJaccetturo/status/1965456450991554988",
+      "category": "Workflow",
+      "access": "unverified",
+      "skills": [],
+      "imageUrl": "assets/pjace/origin.svg",
+      "imageKind": "illustration",
+      "imageAltEn": "Three historical silhouettes arranged as a filmstrip",
+      "imageAltZh": "胶片上并列的三个年代剪影"
+    },
+    {
+      "id": "pjace-im8-campaign",
+      "titleEn": "120M Views in TWO DAYS: How we made our new viral AI ad for David Beckham’s company, IM8",
+      "titleZh": "IM8 广告拆解：视觉母题、数字替身与首发",
+      "url": "https://pjace.beehiiv.com/p/120m-views-in-two-days-how-we-made-our-new-viral-ai-ad-for-david-beckham-s-company-im8",
+      "category": "Case Study",
+      "access": "public",
+      "date": "2025-08-27",
+      "summaryEn": "Genre’s case study covers the IM8 spot’s opening transition, branded imagery and use of a digital double. Its audience figures are PJ’s reported numbers, not an independently verified measurement.",
+      "summaryZh": "Genre 复盘了 IM8 广告的开场转场、品牌视觉与数字替身。标题中的传播数字为 PJ 自述，不是独立核实的统计。",
+      "tags": [
+        "IM8",
+        "Veo 3",
+        "Kling",
+        "Brand Campaign"
+      ],
+      "skills": [
+        {
+          "label": "Opening image",
+          "summaryEn": "Use the first visual to tie the campaign’s colors and premise together before the rest of the narrative unfolds.",
+          "summaryZh": "在叙事展开前，先用首个视觉把品牌颜色和核心概念连起来。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/62d2da1a-26ec-42e6-9e3b-01df2d733130/Screenshot_2025-08-27_at_8.20.57_PM.png?t=1756351296",
+      "resources": [
+        {
+          "url": "https://x.com/PJaccetturo/status/1960600712251105650",
+          "labelZh": "IM8 广告提示词和制作长帖",
+          "labelEn": "IM8: prompts and production thread"
+        }
+      ]
+    },
+    {
+      "id": "pjace-lindy-ad",
+      "titleEn": "Steal our viral ad formula that got us 100M views in a month",
+      "titleZh": "Lindy 广告案例：从喜剧开场到产品行动号召",
+      "url": "https://pjace.beehiiv.com/p/steal-our-viral-ad-formula-that-got-us-100m-views-in-a-month-e7742bdae1e74b81",
+      "category": "Case Study",
+      "access": "public",
+      "date": "2025-08-13",
+      "summaryEn": "The Lindy office comedy is a case study in building a clear product story around an attention-grabbing opener. PJ also explains how the team reworked a difficult action beat in the edit.",
+      "summaryZh": "Lindy 的办公室喜剧展示了如何从抓人的开场转入具体的产品叙事。PJ 也解释了团队怎样在剪辑中重构难以生成的动作。",
+      "tags": [
+        "Veo 3",
+        "Suno",
+        "Ad Writing",
+        "Editing"
+      ],
+      "skills": [
+        {
+          "label": "Make the hook earn its place",
+          "summaryEn": "Connect the opening surprise to an actual product benefit before asking the audience to act.",
+          "summaryZh": "先让开场的意外与真实产品价值发生联系，再引导观众采取行动。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e15c534a-a895-41b2-bf2d-944c97be239c/Screenshot_2025-08-12_at_11.55.18_PM.png?t=1755068142",
+      "resources": [
+        {
+          "url": "https://x.com/PJaccetturo/status/1955508034001834178",
+          "labelZh": "Lindy 广告策略与制作长帖",
+          "labelEn": "Lindy: ad strategy and production thread"
+        }
+      ]
+    },
+    {
+      "id": "pjace-jonah-tv",
+      "titleEn": "Make an AI TV Show in 15 Easy Steps",
+      "titleZh": "《约拿》项目：25 分钟 AI 剧集幕后索引",
+      "url": "https://pjace.beehiiv.com/p/make-an-ai-tv-show-in-15-easy-steps",
+      "category": "Workflow",
+      "access": "public",
+      "date": "2025-07-18",
+      "summaryEn": "This post introduces a 25-minute episode about Jonah and links out to the author’s video-rich breakdown. The Beehiiv page is a starting point rather than the complete 15-step guide.",
+      "summaryZh": "本篇介绍一部 25 分钟的《约拿》剧集，并把读者引向作者在 X 上发布的完整视频流程。Beehiiv 原文是入口，不是完整的 15 步教程。",
+      "tags": [
+        "Episodic",
+        "Shot Design",
+        "Prompting"
+      ],
+      "skills": [
+        {
+          "label": "Frame direction",
+          "summaryEn": "Separate the performance, depth layers and lighting when describing a single shot.",
+          "summaryZh": "描述单个镜头时，把表演、景深层次和光线分开写清楚。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/95998da7-2b19-4193-86af-abb490844ddb/freepik__retouch__81739.png?t=1752822107",
+      "resources": [
+        {
+          "url": "https://x.com/PJaccetturo/status/1946101701548880029",
+          "labelZh": "《约拿》15 步完整制作长帖",
+          "labelEn": "Jonah: full 15-step X workflow"
+        }
+      ]
+    },
+    {
+      "id": "pjace-popeyes-grok",
+      "titleEn": "Oops, we started the next trend.",
+      "titleZh": "Popeyes 与 Grok 广告：品牌喜剧与分镜沟通",
+      "url": "https://pjace.beehiiv.com/p/oops-we-started-the-next-trend-7160f3eff5d53162",
+      "category": "Case Study",
+      "access": "public",
+      "date": "2025-07-14",
+      "summaryEn": "A recap of spots for Popeyes and Grok leads into PJ’s view on comedy-led branded content, with examples of production shot lists and visual pitches.",
+      "summaryZh": "PJ 从 Popeyes 与 Grok 两支广告谈到以喜剧带动品牌内容的思路，还举例说明如何用镜头表和动态样片沟通创意。",
+      "tags": [
+        "Veo 3",
+        "Brand Campaign",
+        "Pitch",
+        "Ad Writing"
+      ],
+      "skills": [
+        {
+          "label": "Visual pitch",
+          "summaryEn": "A short moving example can clarify timing and tone faster than prose alone.",
+          "summaryZh": "短动态样片能比单靠文字更直观地传达节奏与语气。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/2073ef6c-0d38-4828-8733-a30bfc0da8b8/Screenshot_2025-07-09_at_10.23.09_PM.png?t=1752462933",
+      "resources": [
+        {
+          "url": "https://x.com/PJaccetturo/status/1943185221815537719",
+          "labelZh": "Grok 4 广告逐步制作长帖",
+          "labelEn": "Grok 4: step-by-step X breakdown"
+        },
+        {
+          "url": "https://x.com/PJaccetturo/status/1943321631272923229",
+          "labelZh": "Popeyes 广告制作长帖",
+          "labelEn": "Popeyes production thread"
+        },
+        {
+          "url": "https://x.com/PJaccetturo/status/1943347391815651736",
+          "labelZh": "Kalshi《Defy the Odds》制作长帖",
+          "labelEn": "Kalshi: Defy the Odds production thread"
+        }
+      ]
+    },
+    {
+      "id": "pjace-x-kalshi-yolo",
+      "titleEn": "Kalshi YOLO: from historical underdogs to a one-week ad",
+      "titleZh": "Kalshi《YOLO》：从历史逆袭主题到一周广告制作",
+      "date": "2025-07-10",
+      "summaryEn": "A separate follow-up to the NBA Finals spot. PJ and head writer Nate Dern scripted it, Theo Dudley directed, outside writers pitched alternative jokes, and client approval of the shot list preceded concept passes.",
+      "summaryZh": "它不是 6 月 NBA 总决赛广告，而是另一支后续广告。PJ 和主笔 Nate Dern 构思历史逆袭题材，Theo Dudley 执导，外部写手补备选笑点，客户批准镜头单后才进入概念制作。",
+      "tags": [
+        "X",
+        "commercial",
+        "scriptwriting",
+        "comedy",
+        "client-workflow"
+      ],
+      "url": "https://x.com/PJaccetturo/status/1943347391815651736",
+      "category": "Workflow",
+      "access": "unverified",
+      "skills": [],
+      "imageUrl": "assets/pjace/kalshi-yolo.svg",
+      "imageKind": "illustration",
+      "imageAltEn": "A branching joke board resolving into a checked shot list",
+      "imageAltZh": "多个笑点方案汇入一张打勾的镜头清单"
+    },
+    {
+      "id": "pjace-kalshi-nba-finals",
+      "titleEn": "I can’t believe Disney allowed us to run this AI ad during the NBA Finals 😂",
+      "titleZh": "Kalshi 广告幕后：Veo 3 的镜头迭代与剪辑",
+      "url": "https://pjace.beehiiv.com/p/i-can-t-believe-disney-allowed-us-to-run-this-ai-ad-during-the-nba-finals-f77e73388ab4ca62",
+      "category": "Case Study",
+      "access": "public",
+      "date": "2025-06-11",
+      "summaryEn": "PJ relates how he designed and assembled a Kalshi ad with Veo 3. The case is most useful for understanding the gap between raw generations and the shots that made the cut.",
+      "summaryZh": "PJ 回顾如何用 Veo 3 设计并剪成一支 Kalshi 广告。这个案例最值得看的是：生成了许多素材，真正能用的镜头却有限。",
+      "tags": [
+        "Veo 3",
+        "Shot Planning",
+        "Editing",
+        "Brand Campaign"
+      ],
+      "skills": [
+        {
+          "label": "Generation triage",
+          "summaryEn": "Review alternatives for performance, readability and sound before committing them to the cut.",
+          "summaryZh": "入剪前对比候选版本的表演、可读性和声音，而不是只挑画质最好的。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/b83393d3-6e50-484a-89fd-d276eefbe46a/Screenshot_2025-06-11_at_11.52.48_AM.png?t=1749689664"
+    },
+    {
+      "id": "pjace-bible-vlog",
+      "titleEn": "My God, what have I done?",
+      "titleZh": "圣经人物 Vlog：短视频形式与 Veo 3 制作笔记",
+      "url": "https://pjace.beehiiv.com/p/my-god-what-have-i-done",
+      "category": "Case Study",
+      "access": "public",
+      "date": "2025-06-03",
+      "summaryEn": "PJ reflects on a series that recasts biblical figures as contemporary vloggers, then discusses social format choices and how he structured Veo 3 shots.",
+      "summaryZh": "PJ 复盘将圣经人物设定为当代视频博主的系列，并延伸到社交平台的形式选择与 Veo 3 镜头的组织方式。",
+      "tags": [
+        "Veo 3",
+        "Social Video",
+        "First-Person",
+        "Comedy"
+      ],
+      "skills": [
+        {
+          "label": "Format as point of view",
+          "summaryEn": "Give the camera an in-world reason to be there, so the delivery format becomes part of the joke.",
+          "summaryZh": "给镜头一个在故事里出现的理由，让拍摄形式本身也成为笑点。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/e8903695-47f8-46dc-9893-9e527ca4e458/Screenshot_2025-06-02_at_6.46.34_PM.png?t=1748926064",
+      "resources": [
+        {
+          "url": "https://x.com/PJaccetturo/status/1928870440942120978",
+          "labelZh": "《但以理》自拍视角参考与提示词",
+          "labelEn": "Daniel vlog: reference and prompt"
+        }
+      ]
+    },
+    {
+      "id": "pjace-veo-gold-rush",
+      "titleEn": "Don’t Miss the Veo 3 Gold Rush",
+      "titleZh": "Veo 3 早期案例：仿药品广告的喜剧反转",
+      "url": "https://pjace.beehiiv.com/p/don-t-miss-the-veo-3-gold-rush",
+      "category": "Workflow",
+      "access": "public",
+      "date": "2025-05-23",
+      "summaryEn": "An early Veo 3 experiment starts from a recognizable pharmaceutical-ad format and then subverts it. The piece also discusses script review, generation rejects and editorial choices.",
+      "summaryZh": "这篇早期 Veo 3 实验先建立观众熟悉的药品广告套路，再将其反转。文章也谈到脚本筛选、废片判断与剪辑取舍。",
+      "tags": [
+        "Veo 3",
+        "Text-to-Video",
+        "Comedy",
+        "Editing"
+      ],
+      "skills": [
+        {
+          "label": "Reset a failing shot",
+          "summaryEn": "If repeated takes miss the same beat, change the staging rather than endlessly rerunning it.",
+          "summaryZh": "如果重复生成仍解决不了同一个问题，就改调度或换镜头，而不是继续重跑。"
+        }
+      ],
+      "imageUrl": "https://i.ytimg.com/vi/pAdQ1liFHA0/hqdefault.jpg"
+    },
+    {
+      "id": "pjace-midjourney-omni",
+      "titleEn": "Midjourney just killed ChatGPT",
+      "titleZh": "Midjourney Omni Reference：跨场景保留人物外观",
+      "url": "https://pjace.beehiiv.com/p/midjourney-just-killed-chatgpt-724f6ecdcd55b1e6",
+      "category": "Technique",
+      "access": "public",
+      "date": "2025-05-01",
+      "summaryEn": "This early Omni Reference tutorial tests how a single reference can carry a recognizable identity into different cinematic settings. The headline is rhetorical, not a product comparison.",
+      "summaryZh": "这篇 Omni Reference 早期教程测试如何把同一个可辨认的人物带入不同电影场景。英文标题是修辞，不是对两款产品的客观评测。",
+      "tags": [
+        "Midjourney",
+        "Omni Reference",
+        "Character Consistency"
+      ],
+      "skills": [
+        {
+          "label": "Reference testing",
+          "summaryEn": "Check the same character across changing framing and lighting, not just in one favored portrait.",
+          "summaryZh": "别只看一张满意的肖像；在不同景别和光线里检查是否仍能认出同一个人物。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/979bd665-e09a-4b92-98f4-42dfbf1b4d85/Screenshot_2025-05-01_at_8.22.13_PM.png?t=1746157414"
+    },
+    {
+      "id": "pjace-midjourney-cinematic",
+      "titleEn": "PJ’s Secret Midjourney Prompt",
+      "titleZh": "PJ 的 Midjourney 电影感提示词结构",
+      "url": "https://pjace.beehiiv.com/p/pj-s-secret-midjourney-prompt",
+      "category": "Technique",
+      "access": "public",
+      "date": "2025-04-21",
+      "summaryEn": "A brief prompting lesson demonstrates how naming the camera treatment and visual atmosphere can steer Midjourney toward the intended cinematic frame.",
+      "summaryZh": "这篇短教程展示如何把摄影处理方式和画面氛围描述得更明确，让 Midjourney 更贴近预想中的电影画面。",
+      "tags": [
+        "Midjourney",
+        "Prompting",
+        "Camera Language"
+      ],
+      "skills": [
+        {
+          "label": "Concrete image direction",
+          "summaryEn": "Specify the framing and texture you want instead of relying on a generic request for a cinematic look.",
+          "summaryZh": "与其笼统要求“电影感”，不如直接交代想要的景别与质感。"
+        }
+      ],
+      "imageUrl": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/74cbaa56-cebe-496e-bccc-b48282f140cc/pjace_An_anamorphic_close-up_of_an_ancient_Chinese_hunter_dra_6c386f6f-dccc-4d0a-ab33-32c4b93e7af7_2.png?t=1745170508"
+    },
+    {
+      "id": "pjace-newsletter-intro",
+      "titleEn": "AI Filmmaking Is Taking Off—Here’s How to Catch Up",
+      "titleZh": "AI 影像创作入门：PJ Ace 通讯发刊词",
+      "url": "https://pjace.beehiiv.com/p/ai-filmmaking-is-taking-off-here-s-how-to-catch-up",
+      "category": "Newsletter",
+      "access": "public",
+      "date": "2025-04-15",
+      "summaryEn": "PJ sets out the newsletter’s educational focus: public notes on AI filmmaking practice for newcomers and working creators. This introductory issue does not teach a specific technique.",
+      "summaryZh": "PJ 在发刊词中说明通讯面向新手与创作者，计划分享 AI 影像制作经验。这一期是栏目介绍，不是单项技术教程。",
+      "tags": [
+        "AI Filmmaking",
+        "Orientation"
+      ],
+      "skills": [],
+      "imageUrl": "assets/pjace/newsletter-intro.svg",
+      "imageKind": "illustration",
+      "imageAltEn": "An open field notebook with a camera framing sketch",
+      "imageAltZh": "打开的笔记本与手绘取景框"
+    },
+    {
+      "id": "pjace-x-midjourney-v7-short",
+      "titleEn": "What We Leave Behind: a low-overhead short-film workflow",
+      "titleZh": "《What We Leave Behind》：低成本短片的镜头工作流",
+      "date": "2025-04-04",
+      "summaryEn": "PJ builds a shot list in ChatGPT, iterates framings, generates stills with Midjourney v7, upscales selected images 2× in Topaz and uses restrained motion prompts in Kling. He did not finish the planned sound-effects and narration pass in this version.",
+      "summaryZh": "用 ChatGPT 拆镜头单并补远景／近景，Midjourney v7 生成静帧，Topaz 放大两倍，最后在 Kling 用简短运动指令动画化。这个版本没有完成原计划的音效和旁白，不宜称完整后期案例。",
+      "tags": [
+        "X",
+        "short-film",
+        "stills-to-motion",
+        "shot-list",
+        "historical",
+        "ChatGPT",
+        "Midjourney v7",
+        "Topaz Gigapixel",
+        "Kling"
+      ],
+      "url": "https://x.com/PJaccetturo/status/1908085409198096422",
+      "category": "Workflow",
+      "access": "unverified",
+      "skills": [],
+      "imageUrl": "assets/pjace/midjourney-v7-short.svg",
+      "imageKind": "illustration",
+      "imageAltEn": "Stills progressing from a small frame to a large frame with motion traces",
+      "imageAltZh": "小画幅放大后加入运动轨迹的分镜"
+    },
+    {
+      "id": "pjace-x-lotr-102-shot",
+      "titleEn": "102-shot Fellowship fan trailer: shot-by-shot restyling",
+      "titleZh": "《魔戒》同人预告：102 镜头逐镜风格转换",
+      "date": "2025-03-27",
+      "summaryEn": "Use the source edit as a pacing and continuity template: export frames for all 102 shots, restyle them in Sora, animate in Kling and Luma, then cut the regenerated shots back in sync. This is unofficial fan work, not a licensed trailer.",
+      "summaryZh": "以原剪辑作为节奏模板：截取 102 个镜头，用 Sora 转绘，在 Kling 和 Luma 分别生成动作，最后对回原来的剪辑节奏。属于非官方同人实验。",
+      "tags": [
+        "X",
+        "fan-film",
+        "animation",
+        "restyling",
+        "editing",
+        "OpenAI Sora",
+        "Kling",
+        "Luma"
+      ],
+      "url": "https://x.com/PJaccetturo/status/1905151190872309907",
+      "category": "Workflow",
+      "access": "unverified",
+      "skills": [],
+      "imageUrl": "assets/pjace/lotr-102-shot.svg",
+      "imageKind": "illustration",
+      "imageAltEn": "Two synchronised film timelines with matching cuts",
+      "imageAltZh": "上下两条剪辑时间线上一一对齐的切点"
+    },
+    {
+      "id": "pjace-x-princess-mononoke",
+      "titleEn": "Princess Mononoke fan trailer: restoring composition shot by shot",
+      "titleZh": "《幽灵公主》同人预告：逐镜重建构图和角色",
+      "date": "2024-10-03",
+      "summaryEn": "Historical case: use the original trailer as a shot map, generate character bases and visual descriptions, use controlled Midjourney character reference, animate selected frames in Kling, and rebuild the cut in Final Cut Pro. Original X post is reported withdrawn; use the creator’s Reddit copy to read it.",
+      "summaryZh": "历史案例：用原预告作镜头图谱，先做角色基础素材，再用图像描述和可调人物参考重建构图，用 Kling 动画化，在 Final Cut Pro 对回原轨。X 原帖据报道撤下，以作者本人 Reddit 复贴作可读入口。",
+      "tags": [
+        "X",
+        "fan-film",
+        "composition",
+        "character-reference",
+        "archival",
+        "Magnific",
+        "ChatGPT",
+        "Midjourney",
+        "Kling 1.5",
+        "Final Cut Pro"
+      ],
+      "url": "https://x.com/PJaccetturo/status/1841884941724065984",
+      "category": "Workflow",
+      "access": "unverified",
+      "skills": [],
+      "resources": [
+        {
+          "url": "https://www.reddit.com/r/midjourney/comments/1fvci48/i_spent_745_in_kling_credits_to_bring_the/",
+          "labelZh": "作者在 Reddit 的可读复贴",
+          "labelEn": "Read the creator’s Reddit version"
+        }
+      ],
+      "imageUrl": "assets/pjace/princess-mononoke.svg",
+      "imageKind": "illustration",
+      "imageAltEn": "Two forest compositions with identical framing guides",
+      "imageAltZh": "构图一致的两幅森林分镜及取景辅助线"
+    }
+  ],
+  "creatorUrl": "https://pjace.beehiiv.com/",
+  "coverage": {
+    "en": "The original Beehiiv archive, verified X creator workflows and replay links, plus the November 30 AI film production retrospective. This is an index, not a mirror of posts or Skills.",
+    "zh": "保留 Beehiiv 归档、已核实的 X 工作流和回放链接，新加 11 月 30 日的 AI 电影制作复盘。不转载全文或 Skill 文件。"
+  },
+  "resources": [
+    {
+      "url": "https://x.com/PJaccetturo",
+      "labelZh": "PJ Ace 的 X 主页",
+      "labelEn": "PJ Ace on X"
+    },
+    {
+      "url": "https://pjace.beehiiv.com/",
+      "labelZh": "PJ Ace 的 Beehiiv 通讯",
+      "labelEn": "PJ Ace’s Beehiiv newsletter"
+    }
+  ]
+}
