@@ -1,6 +1,90 @@
 {
   "entries": [
     {
+      "id": "higgs-arena-zero-2-workshop",
+      "date": "2026-12-11",
+      "url": "https://higgsfield.ai/ai-filmmaking-workshop",
+      "category": "filmmaking",
+      "access": "public",
+      "titleEn": "Arena Zero 2 workshop: character continuity and shot review",
+      "titleZh": "《Arena Zero 2》制作工作坊：角色一致性与逐镜质检",
+      "summaryEn": "Upcoming live session on maintaining a character’s face, body and voice across shots, with a full scene build and a look at the team’s shot reviews. December 16 at 18:00 UTC. This is the event page, not a replay.",
+      "summaryZh": "官方预告：团队会拆解同一角色的脸、体态、声音怎样跨镜头保持一致，并现场搭一整个场景。直播为北京时间 12 月 17 日凌晨 2 点；这条是活动入口，不是回放。",
+      "tags": [
+        "Arena Zero 2",
+        "Character continuity",
+        "Shot review"
+      ],
+      "resources": [],
+      "skills": [],
+      "imageUrl": "https://static.higgsfield.ai/tsukuyomi-intro/launch/hero-workshop-poster.webp",
+      "imageAltZh": "《Arena Zero 2》制作工作坊：角色一致性与逐镜质检",
+      "imageAltEn": "Arena Zero 2 workshop: character continuity and shot review"
+    },
+    {
+      "id": "higgs-happywan-shot-guide",
+      "date": "2026-12-08",
+      "url": "https://higgsfield.ai/blog/happy-wan-prompt-guide",
+      "category": "video",
+      "access": "public",
+      "titleEn": "HappyWan multi-shot guide: time action, camera and dialogue",
+      "titleZh": "HappyWan 多镜头拆解：用时间段写动作、运镜和对白",
+      "summaryEn": "Four official examples cover a multi-shot scene, a product shot, an ad and dialogue, with the original prompts on the source page. Try a short draft first and check cut points, action continuity and dialogue timing.",
+      "summaryZh": "官方并排展示多镜头、产品、广告和对白四种例子，保留原提示词。先试一段 10 秒的低成本草稿，重点检查切点、动作衔接和对白时间。",
+      "tags": [
+        "HappyWan",
+        "Multi-shot",
+        "Original prompts"
+      ],
+      "resources": [],
+      "skills": [],
+      "imageUrl": "https://cdn.sanity.io/images/s479xw3z/production/85d87af904aae43c971b784811776d5bfee28641-3279x1844.png?w=720",
+      "imageAltZh": "HappyWan 多镜头拆解：用时间段写动作、运镜和对白",
+      "imageAltEn": "HappyWan multi-shot guide: time action, camera and dialogue"
+    },
+    {
+      "id": "higgs-nano-banana-3-reframe",
+      "date": "2026-12-08",
+      "url": "https://higgsfield.ai/blog/nano-banana-3-on-higgsfield",
+      "category": "workflow",
+      "access": "public",
+      "titleEn": "Nano Banana 3: reframe an approved still from landscape to portrait",
+      "titleZh": "Nano Banana 3：从横版定稿扩成竖版",
+      "summaryEn": "The guide demonstrates a 16:9 to 9:16 reframe. Compare subject, lettering and light against the approved still. Editable layer separation is a separate Higgsfield Layers workflow.",
+      "summaryZh": "文章用产品图演示从 16:9 到 9:16，适合对照检查主体、字样和光线是否在扩图时跑掉。Higgsfield 的多图层拆分另走 Layers。",
+      "tags": [
+        "Nano Banana 3",
+        "Reframing",
+        "Art direction"
+      ],
+      "resources": [],
+      "skills": [],
+      "imageUrl": "https://cdn.sanity.io/images/s479xw3z/production/079cedbb625ca2c4dc132619f897e9b69a501362-3102x1745.png?w=720",
+      "imageAltZh": "Nano Banana 3：从横版定稿扩成竖版",
+      "imageAltEn": "Nano Banana 3: reframe an approved still from landscape to portrait"
+    },
+    {
+      "id": "higgs-editing-room-shot-repair",
+      "date": "2026-11-21",
+      "url": "https://higgsfield.ai/blog/higgsfield-editing-room",
+      "category": "editing",
+      "access": "public",
+      "titleEn": "Editing Room: repair one shot without remaking the entire cut",
+      "titleZh": "Editing Room：只重做剪辑里有问题的一镜",
+      "summaryEn": "Upload an existing cut, let the editor split it into shots, and revise the person, location, angle, movement or lighting in a selected shot. Compare with the original and check the cuts on either side.",
+      "summaryZh": "先上传已有剪辑，由工具切分镜头，再针对其中一镜改人物、场景、机位、运镜或光线。对照原版时，留意改动有没有破坏前后镜头的接戏。",
+      "tags": [
+        "Editing Room",
+        "Continuity editing",
+        "Shot repair"
+      ],
+      "resources": [],
+      "skills": [],
+      "imageUrl": "https://cdn.sanity.io/images/s479xw3z/production/90cc70a98ad03367979d834b8c2a4d48fff35af7-2308x1303.png?w=720",
+      "imageAltZh": "Editing Room：只重做剪辑里有问题的一镜",
+      "imageAltEn": "Editing Room: repair one shot without remaking the entire cut"
+    },
+    {
       "id": "aI3GJhX8rQs",
       "date": "2026-11-30",
       "url": "https://www.youtube.com/watch?v=aI3GJhX8rQs",
