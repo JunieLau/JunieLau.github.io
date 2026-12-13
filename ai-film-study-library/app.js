@@ -262,7 +262,7 @@ q('#clear').addEventListener('click',()=>{state.query=state.cat=state.access='';
 function loadSection(section){
  const id=++state.seq;state.section=section;state.tab='all';state.query=state.cat=state.access='';state.site={};state.entries=[];state.skillEntries=[];state.loading=true;state.error=false;q('#search').value='';q('#creator-link').hidden=true;
  decorateStatic();render();
- fetch(new URL(SRC[section].file,document.baseURI)).then(r=>{if(!r.ok)throw Error('Missing catalog');return r.json()}).then(x=>{if(id===state.seq)hydrate(x)}).catch(()=>{if(id===state.seq)state.error=true}).finally(()=>{if(id===state.seq){state.loading=false;decorateStatic();render()}});
+ fetch(new URL(SRC[section].file+'?v=20261214-all-sections',document.baseURI),{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('Missing catalog');return r.json()}).then(x=>{if(id===state.seq)hydrate(x)}).catch(()=>{if(id===state.seq)state.error=true}).finally(()=>{if(id===state.seq){state.loading=false;decorateStatic();render()}});
 }
 qa('[data-source]').forEach(a=>a.addEventListener('click',e=>{if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey&&e.button===0){e.preventDefault();const s=a.dataset.source;if(s!==state.section){history.pushState({},'',a.href);loadSection(s)}}}));
 window.addEventListener('popstate',()=>{if(route()!==state.section)loadSection(route())});
