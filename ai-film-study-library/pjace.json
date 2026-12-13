@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "pjace-x-2131033699370360918",
+      "date": "2026-12-10",
+      "url": "https://x.com/PJaccetturo/status/2131033699370360918",
+      "category": "workflow",
+      "access": "public",
+      "titleEn": "Nexus: previsualise the camera, then add the cast",
+      "titleZh": "PJ Ace《Nexus》：先在 Blender 锁运镜，再用 Seedance 加演员",
+      "summaryEn": "PJ Ace describes rendering the environments without actors, then using Seedance to add the performances. Compare the camera move in the raw scene against the same move in the finished sequence. His reported savings are specific to this episode.",
+      "summaryZh": "作者先在 Blender 渲染没有演员的场景，定好运镜，再用 Seedance 加演员。建议对照空场景与完成镜头，重点看机位和运动是否保住。节省金额是作者对这一集的自述。",
+      "tags": [
+        "Nexus",
+        "Blender",
+        "Seedance",
+        "Camera blocking"
+      ],
+      "resources": [
+        {
+          "labelEn": "Watch the episode",
+          "labelZh": "看这一集",
+          "url": "https://www.youtube.com/watch?v=EDfKq-ayH8k"
+        }
+      ],
+      "skills": [],
+      "imageUrl": "https://i.ytimg.com/vi/EDfKq-ayH8k/hqdefault.jpg",
+      "imageAltZh": "《Nexus》该集 YouTube 封面",
+      "imageAltEn": "Nexus episode cover on YouTube"
+    },
+    {
       "id": "pjace-x-2127429595117084877",
       "date": "2026-11-30",
       "url": "https://x.com/PJaccetturo/status/2127429595117084877",
